@@ -4,7 +4,7 @@ A single-page family clinic website built with Next.js **14.2 (App Router)**, Ty
 
 ## Run locally
 
-Use **Node.js 22 LTS** (minimum 20.19) and npm. Run commands from the repository root, not the `drhusain/` directory.
+Use **Node.js 22 LTS** (minimum 20.19) and npm. Run commands from the repository root.
 
 ```sh
 npm ci
@@ -142,7 +142,6 @@ Generated output, installed packages and private environment files are omitted.
 │   ├── route.test.ts
 │   ├── seo.test.ts
 │   └── browser/clinic.spec.ts
-├── drhusain/DOCS.md
 ├── .env.example
 ├── .eslintrc.json
 ├── .gitignore

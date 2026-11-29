@@ -7,4 +7,3 @@ next-env.d.ts
 *.tsbuildinfo
 public/
 app/fonts/
-drhusain/
